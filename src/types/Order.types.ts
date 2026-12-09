@@ -1,18 +1,18 @@
-type OrderStatus = "completed" | "pending" | "cancelled";
+ export type OrderStatus = "completed" | "pending" | "cancelled";
 
 interface Customer {
-  id: number;
+  id: string;
   name: string;
 }
 
-interface OrderItem {
+export interface OrderItem {
   sku: string;
   name: string;
   price: number;
   quantity: number;
 }
 
-interface Order {
+export interface Order {
   id: string;
   customer: Customer;
   status: OrderStatus;

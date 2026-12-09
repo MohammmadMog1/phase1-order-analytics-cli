@@ -1,7 +1,7 @@
-type ShipmentSatus = "delivered" | "processing" | "lost";
+export type ShipmentStatus = "delivered" | "processing" | "lost";
 
-interface ShipmentStatus {
+export interface Shipment  {
   orderId: string;
-  status: ShipmentSatus;
+  status: ShipmentStatus;
   delayMs: number;
 }
